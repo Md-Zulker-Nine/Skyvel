@@ -1,0 +1,265 @@
+/* =========================================================
+   Skyvel — mobile-first refinements (max-width: 760px)
+   Loaded last on every page. Mobile is the primary
+   experience, so this file raises the floor on type size,
+   contrast and tap targets without touching desktop.
+   ========================================================= */
+
+@media (max-width: 760px) {
+  /* ---------- Reading scale ---------- */
+  body { font-size: 16.5px; line-height: 1.68; }
+
+  .container { width: min(100% - 40px, var(--container)); }
+  .lead { font-size: 16.5px; line-height: 1.68; }
+  .section-lead { font-size: 16px; margin-top: 14px; }
+  .section-head { margin-bottom: 32px; }
+  .section-head.split .head-note { font-size: 15px; }
+
+  .eyebrow { font-size: 9.8px; letter-spacing: 0.1em; padding: 7px 11px; gap: 7px; }
+  .kicker { font-size: 11px; letter-spacing: 0.16em; }
+  .mono { font-size: 11px; letter-spacing: 0.13em; }
+  h2.section-title { font-size: clamp(1.9rem, 8.6vw, 2.6rem); line-height: 1.1; }
+
+  .btn { min-height: 50px; font-size: 15px; }
+  .btn-lg { min-height: 54px; font-size: 15.5px; }
+  .btn-sm { min-height: 44px; font-size: 13.5px; }
+  .pill { font-size: 10.5px; padding: 6px 10px; }
+
+  /* ---------- Nav + footer ---------- */
+  .site-header {
+    padding-left: max(12px, env(safe-area-inset-left));
+    padding-right: max(12px, env(safe-area-inset-right));
+  }
+  .nav-toggle { width: 44px; height: 44px; }
+  .nav-actions .btn { min-height: 44px; padding-block: 0; }
+  .brand-text strong { font-size: 16px; }
+  .brand-text small { font-size: 9px; letter-spacing: 0.22em; }
+  .mobile-menu a { font-size: 15.5px; padding: 14px; }
+
+  .site-footer { padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
+  .footer-brand p { font-size: 15px; }
+  .footer-tag { font-size: 10.5px; }
+  .footer-col h4 { font-size: 11px; }
+  .footer-col a, .footer-col li { font-size: 15px; }
+  .footer-col ul { gap: 13px; }
+  .social-btn { width: 44px; height: 44px; border-radius: 12px; }
+  .footer-bottom { font-size: 13px; }
+
+  /* ---------- Hero ---------- */
+  .hero #scene,
+  .page-hero #scene {
+    opacity: 0.9;
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
+
+  .hero { padding-top: calc(var(--nav-h) + 62px); padding-bottom: 56px; }
+  .hero h1 { font-size: clamp(2.45rem, 10.2vw, 3.15rem); line-height: 1.05; letter-spacing: -0.032em; }
+  .hero-copy .lead { margin-top: 20px; font-size: 16.5px; line-height: 1.66; color: var(--muted); }
+  .hero-actions { margin-top: 26px; gap: 10px; }
+  .hero-trust { margin-top: 28px; padding-top: 22px; gap: 14px; }
+  .hero-trust .stars { font-size: 13px; }
+  .hero-trust p { font-size: 13.5px; line-height: 1.5; margin-top: 5px; }
+
+  .hero-visual { min-height: 410px; margin-top: 4px; }
+  .float-card-wrap > .shortlist { width: min(340px, 100%); padding: 18px; border-radius: 20px; }
+  .float-chip { display: none; }
+  .shortlist .sl-head strong { font-size: 15.5px; line-height: 1.35; }
+  .live { font-size: 10px; padding: 5px 8px; }
+  .candidate { padding: 12px 0; gap: 12px; }
+  .candidate strong { font-size: 14px; }
+  .candidate small { font-size: 12px; }
+  .avatar { width: 38px; height: 38px; font-size: 12px; }
+  .match { font-size: 10.5px; padding: 4px 7px; }
+  .sl-foot { font-size: 10px; letter-spacing: 0.08em; }
+
+  /* ---------- Stats + marquee ---------- */
+  .stats-wrap { margin-top: -34px; }
+  .stat { padding: 18px 16px; }
+  .stat .num { font-size: 1.95rem; }
+  .stat p { font-size: 10.5px; letter-spacing: 0.1em; line-height: 1.45; margin-top: 8px; }
+
+  .marquee { margin-top: 48px; padding: 16px 0; }
+  .marquee-group { gap: 24px; padding-right: 24px; }
+  .marquee-group span { font-size: 14px; gap: 24px; }
+
+  /* ---------- About ---------- */
+  .about-copy .lead { margin-top: 18px; }
+  .about-detail { color: var(--muted); margin-top: 16px; font-size: 15.5px; line-height: 1.68; }
+  .about-list { gap: 14px; margin-top: 26px; }
+  .about-list li { font-size: 15.5px; line-height: 1.55; }
+  .about-list .tick { width: 24px; height: 24px; }
+
+  .about-cards { padding: 4px 0 0; }
+  .profile-card { padding: 22px; }
+  .profile-head .mono { font-size: 10px; }
+  .profile-card h3 { font-size: 1.6rem; margin-top: 16px; }
+  .profile-card > p { font-size: 14.5px; }
+  .facts { margin-top: 20px; }
+  .facts dt { font-size: 10px; letter-spacing: 0.11em; }
+  .facts dd { font-size: 14px; }
+  .sector-mix { margin-top: 18px; }
+  .sector-mix .mix-head { font-size: 10px; letter-spacing: 0.1em; }
+  .mix-row { grid-template-columns: 90px 1fr 34px; gap: 9px; margin-bottom: 10px; }
+  .mix-row span { font-size: 12.5px; }
+  .mix-row b { font-size: 11px; }
+  .floating-note { padding: 16px; margin-top: 12px; }
+  .floating-note .mono { font-size: 10.5px; }
+  .floating-note strong { font-size: 14.5px; }
+
+  /* ---------- Services + process ---------- */
+  .services-grid { gap: 14px; }
+  .service-card { padding: 24px; }
+  .svc-icon { width: 50px; height: 50px; margin-bottom: 18px; }
+  .service-card h3 { font-size: 1.3rem; }
+  .service-card p { font-size: 15px; line-height: 1.62; margin-top: 9px; }
+  .svc-tags { padding-top: 18px; gap: 7px; }
+  .svc-tags span { font-size: 10.5px; padding: 6px 9px; letter-spacing: 0.04em; }
+
+  .step { padding: 22px; }
+  .step::after { font-size: 72px; }
+  .step-dot { width: 44px; height: 44px; font-size: 12px; margin-bottom: 18px; }
+  .step h3 { font-size: 1.16rem; }
+  .step p { font-size: 15px; line-height: 1.62; }
+  .step .mono { font-size: 10.5px; margin-top: 16px; }
+
+  /* ---------- Split panels + voices ---------- */
+  .panel { padding: 24px; }
+  .panel h3 { font-size: 1.5rem; }
+  .panel > p { font-size: 15px; }
+  .panel-list { margin: 20px 0 24px; }
+  .panel-list li { font-size: 15px; line-height: 1.55; }
+
+  .voice { padding: 24px; }
+  .voice p { font-size: 15.5px; line-height: 1.66; }
+  .voice footer { flex-wrap: wrap; row-gap: 8px; }
+  .voice strong { font-size: 14px; }
+  .voice small { font-size: 12.5px; }
+  .voice .stars { font-size: 11px; letter-spacing: 1.5px; }
+  .voice .avatar { width: 42px; height: 42px; font-size: 12px; }
+
+  /* ---------- FAQ ---------- */
+  .faq-aside p { font-size: 15.5px; }
+  .acc-btn { font-size: 15.5px; padding: 18px; gap: 12px; }
+  .acc-panel-inner { font-size: 15px; padding: 0 18px 20px; }
+  .acc-btn .acc-icon { width: 30px; height: 30px; }
+
+  /* ---------- Contact ---------- */
+  .contact-copy .section-title { font-size: clamp(1.95rem, 8.6vw, 2.6rem); }
+  .contact-lines { margin-top: 28px; gap: 10px; }
+  .contact-line-card { padding: 15px 16px; gap: 12px; }
+  .contact-line-card .cl-icon { width: 42px; height: 42px; border-radius: 12px; }
+  .contact-line-card .cl-label { font-size: 10.5px; letter-spacing: 0.11em; }
+  .contact-line-card .cl-value { font-size: 15.5px; }
+  .contact-socials { margin-top: 22px; }
+  .contact-socials .mono { font-size: 11px; }
+
+  .contact-panel { padding: 22px; border-radius: 22px; }
+  .panel-head { flex-direction: column; align-items: flex-start; gap: 8px; margin-bottom: 22px; }
+  .panel-head .pill { margin-top: 0; }
+  .panel-head h3 { font-size: 1.45rem; }
+  .panel-head p { font-size: 14px; line-height: 1.5; }
+
+  .form-grid { gap: 16px; }
+  .field { gap: 8px; }
+  .field label { font-size: 10.5px; letter-spacing: 0.11em; }
+  .field input,
+  .field select,
+  .field textarea {
+    font-size: 16px; /* prevents iOS Safari focus zoom */
+    padding: 14px;
+    min-height: 52px;
+    border-radius: 12px;
+  }
+  .field textarea { min-height: 132px; }
+  .field input[type="file"] { font-size: 13px; padding: 12px; }
+  .field input[type="file"]::file-selector-button { font-size: 12px; padding: 8px 12px; }
+  .field .hint { font-size: 12.5px; line-height: 1.5; }
+  .field .check { font-size: 13.5px; gap: 11px; line-height: 1.55; }
+  .field .check input { width: 20px; height: 20px; border-radius: 6px; margin-top: 0; }
+  .field .check input:checked::after { left: 6px; top: 2px; width: 6px; height: 10px; }
+
+  .form-note { font-size: 12px; }
+  .form-foot .btn { min-width: 0; }
+  .form-status { font-size: 14px; }
+  .privacy-note { font-size: 12px; }
+  .form-success p { font-size: 15px; }
+  .form-success .ref { font-size: 12px; }
+
+  .toast-stack { bottom: calc(18px + env(safe-area-inset-bottom)); width: min(420px, calc(100% - 24px)); }
+  .toast { font-size: 13.5px; padding: 13px 15px; }
+
+  .cta-band { padding-bottom: 56px; }
+  .cta-inner { padding: 28px 22px; border-radius: 24px; gap: 24px; }
+  .cta-inner h2,
+.cta-inner h3 { font-size: clamp(1.7rem, 7.6vw, 2.3rem); }
+  .cta-inner p { font-size: 15px; }
+  .cta-actions { flex-direction: column; }
+  .cta-actions .btn { width: 100%; }
+
+  /* ---------- Careers portal ---------- */
+  .page-hero { padding-top: calc(var(--nav-h) + 64px); padding-bottom: 22px; }
+  .page-hero h1 { font-size: clamp(2.3rem, 9.6vw, 3rem); line-height: 1.06; }
+  .crumbs { font-size: 10px; margin-bottom: 18px; }
+  .page-hero .lead { margin-top: 16px; font-size: 16.5px; }
+
+  .search-wrap { margin-top: 26px; }
+  .search-bar { border-radius: 15px; padding: 7px; }
+  .search-bar input { font-size: 16px; padding: 12px 6px; }
+  .search-bar .btn { min-height: 48px; }
+  .search-tags { gap: 8px; margin-top: 14px; }
+  .search-tags .mono { font-size: 10.5px; }
+  .tag-btn { font-size: 12px; padding: 8px 12px; }
+
+  .hero-badges { gap: 10px 16px; margin-top: 22px; padding-top: 18px; }
+  .hero-badges span { font-size: 12.5px; }
+
+  .portal { padding-top: 28px; }
+  .portal-head h2 { font-size: 1.8rem; }
+  .portal-head .count { font-size: 14px; }
+  .sort-control label { font-size: 10px; }
+  .sort-control select { font-size: 14px; height: 44px; }
+
+  .filter-bar { padding: 10px; gap: 8px; }
+  .filter-search { height: 48px; }
+  .filter-search input { font-size: 16px; }
+  .chip { font-size: 13px; padding: 10px 14px; }
+  .filter-select { font-size: 13.5px; height: 46px; }
+  .filter-clear { font-size: 12.5px; padding: 10px 8px; }
+
+  .job-card { padding: 20px; border-radius: 18px; }
+  .job-top { margin-bottom: 12px; }
+  .job-sector { font-size: 10px; padding: 5px 9px; }
+  .job-posted { font-size: 10px; }
+  .job-card h3 { font-size: 1.35rem; }
+  .job-meta span { font-size: 13px; }
+  .job-summary { font-size: 14.5px; line-height: 1.6; margin-top: 12px; }
+  .job-tags span { font-size: 11.5px; padding: 5px 9px; }
+  .job-foot { margin-top: 16px; padding-top: 14px; }
+  .salary { font-size: 16px; }
+  .salary small { font-size: 11px; }
+  .job-actions .btn { font-size: 13px; padding: 11px 15px; min-height: 44px; }
+  .btn-text { font-size: 13px; padding: 11px 8px; }
+  .job-card .urgent { font-size: 9.5px; padding: 5px 10px; }
+  .empty-state p { font-size: 15px; }
+  .portal-note p { font-size: 14.5px; }
+
+  /* ---------- Dialogs ---------- */
+  dialog.modal, dialog.modal.modal-sm { width: calc(100% - 24px); }
+  .modal-panel { padding: 22px; border-radius: 20px; max-height: 92svh; }
+  .modal-close { width: 40px; height: 40px; top: 12px; right: 12px; }
+  .job-detail-head { padding-right: 44px; }
+  .job-detail-head h2 { font-size: 1.6rem; }
+  .job-detail-meta .mono { font-size: 10px; }
+  .job-detail-meta b { font-size: 14px; }
+  .detail-section { margin-top: 22px; }
+  .detail-section h4 { font-size: 10.5px; }
+  .detail-section p { font-size: 15px; }
+  .detail-list li { font-size: 15px; }
+  .modal-foot .salary { font-size: 18px; }
+  .modal-foot small { font-size: 12px; }
+  .apply-head { padding-right: 44px; }
+  .apply-head h2 { font-size: 1.5rem; }
+  .apply-head p { font-size: 14.5px; }
+  .apply-role-badge { font-size: 13px; padding: 8px 12px; }
+}
