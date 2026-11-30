@@ -146,6 +146,8 @@ function initMobileScene(THREE, scene, camera, renderer, parent) {
 
   let visible = true;
   let running = true;
+  let lastFrame = 0;
+  const frameInterval = 1000 / 30;
   const clock = new THREE.Clock();
 
   if ("IntersectionObserver" in window) {
@@ -177,9 +179,10 @@ function initMobileScene(THREE, scene, camera, renderer, parent) {
     renderer.render(scene, camera);
   }
 
-  function animate() {
+  function animate(now) {
     requestAnimationFrame(animate);
-    if (!visible || !running) return;
+    if (!visible || !running || now - lastFrame < frameInterval) return;
+    lastFrame = now;
     drawFrame();
   }
 

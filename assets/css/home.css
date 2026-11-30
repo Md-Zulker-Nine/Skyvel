@@ -6,6 +6,7 @@
 /* ---------- Hero ---------- */
 .hero {
   position: relative;
+  min-height: 100vh;
   min-height: 100svh;
   display: flex;
   align-items: center;
@@ -302,7 +303,7 @@
 
 /* ---------- Marquee ---------- */
 .marquee {
-  margin-top: clamp(56px, 7vw, 88px);
+  margin-top: clamp(32px, 4vw, 56px);
   border-block: 1px solid var(--stroke);
   padding: 18px 0;
   overflow: hidden;
@@ -549,18 +550,6 @@
   min-height: 250px;
   overflow: hidden;
 }
-.step::after {
-  content: attr(data-step);
-  position: absolute;
-  right: 14px;
-  bottom: -12px;
-  font-family: var(--font-display);
-  font-size: 82px;
-  font-weight: 700;
-  letter-spacing: -0.06em;
-  color: rgba(15, 23, 42, 0.05);
-  line-height: 1;
-}
 .step-dot {
   width: 40px; height: 40px;
   border-radius: 50%;
@@ -753,7 +742,6 @@
   .service-card { min-height: 0; }
   .steps { grid-template-columns: 1fr; }
   .step { min-height: 0; }
-  .step::after { font-size: 64px; }
   .floating-note { position: static; width: 100%; margin-top: 14px; animation: none; }
   .about-cards { padding-bottom: 0; }
   .footer-grid { grid-template-columns: 1fr 1fr; }

@@ -9,7 +9,11 @@
   /* ---------- Reading scale ---------- */
   body { font-size: 16.5px; line-height: 1.68; }
 
-  .container { width: min(100% - 40px, var(--container)); }
+  .container {
+    width: min(100%, var(--container));
+    padding-left: max(20px, env(safe-area-inset-left));
+    padding-right: max(20px, env(safe-area-inset-right));
+  }
   .lead { font-size: 16.5px; line-height: 1.68; }
   .section-lead { font-size: 16px; margin-top: 14px; }
   .section-head { margin-bottom: 32px; }
@@ -79,7 +83,7 @@
   .stat .num { font-size: 1.95rem; }
   .stat p { font-size: 10.5px; letter-spacing: 0.1em; line-height: 1.45; margin-top: 8px; }
 
-  .marquee { margin-top: 48px; padding: 16px 0; }
+  .marquee { margin-top: 32px; padding: 16px 0; }
   .marquee-group { gap: 24px; padding-right: 24px; }
   .marquee-group span { font-size: 14px; gap: 24px; }
 
@@ -117,7 +121,6 @@
   .svc-tags span { font-size: 10.5px; padding: 6px 9px; letter-spacing: 0.04em; }
 
   .step { padding: 22px; }
-  .step::after { font-size: 72px; }
   .step-dot { width: 44px; height: 44px; font-size: 12px; margin-bottom: 18px; }
   .step h3 { font-size: 1.16rem; }
   .step p { font-size: 15px; line-height: 1.62; }

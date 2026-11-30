@@ -156,6 +156,8 @@ Key mobile behaviours:
 - **Buttons and nav touch targets are ≥44 px** for easy one-thumb tapping.
 - **Safe-area insets** are used for the header and footer so nothing sits under the notch/home indicator.
 - **A compact animated 3D globe is used below 760 px**, with reduced renderer detail for mobile.
+- **Mobile rendering is tuned for smooth scrolling on iPhone Safari**: static lightweight backgrounds, no card backdrop blur, a 30 fps globe, and momentum scrolling in the menu and dialogs.
+- **Section spacing follows a consistent rhythm**, with compact mobile gutters and long contact details wrapping without pushing content off-screen.
 - Floating accent chips are hidden on mobile so they never overlap the shortlist card.
 
 No separate mobile page is needed — both pages use the same markup; `mobile.css` is the override layer.

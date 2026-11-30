@@ -4,7 +4,7 @@
 
 .contact-section {
   position: relative;
-  padding: clamp(76px, 9vw, 128px) 0;
+  padding: var(--section-space) 0;
   overflow: hidden;
 }
 .contact-section::before {
@@ -19,10 +19,12 @@
 }
 .contact-grid {
   display: grid;
-  grid-template-columns: 0.86fr 1.14fr;
+  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
   gap: clamp(32px, 5vw, 64px);
   align-items: start;
 }
+.contact-copy,
+.contact-panel { min-width: 0; }
 
 .contact-copy .section-title { font-size: clamp(2rem, 4vw, 3.1rem); }
 .contact-copy .lead { margin-top: 18px; max-width: 430px; }
@@ -32,6 +34,7 @@
   display: flex;
   align-items: center;
   gap: 14px;
+  min-width: 0;
   padding: 15px 17px;
   border-radius: 14px;
   border: 1px solid var(--stroke);
@@ -39,6 +42,7 @@
   box-shadow: 0 10px 26px -22px rgba(15, 23, 42, 0.3);
   transition: background 0.3s, border-color 0.3s, transform 0.3s var(--ease);
 }
+.contact-line-card > span:nth-child(2) { min-width: 0; flex: 1; }
 .contact-line-card:hover { background: #fff; border-color: var(--stroke-strong); transform: translateX(4px); }
 .contact-line-card .cl-icon {
   flex: none;
@@ -58,7 +62,14 @@
   text-transform: uppercase;
   color: var(--dim);
 }
-.contact-line-card .cl-value { display: block; font-size: 13.5px; color: var(--ink); margin-top: 3px; font-weight: 600; }
+.contact-line-card .cl-value {
+  display: block;
+  overflow-wrap: anywhere;
+  font-size: 13.5px;
+  color: var(--ink);
+  margin-top: 3px;
+  font-weight: 600;
+}
 .contact-line-card .cl-arrow { margin-left: auto; color: var(--dim); transition: transform 0.3s, color 0.3s; }
 .contact-line-card:hover .cl-arrow { transform: translate(2px, -2px); color: var(--cyan); }
 

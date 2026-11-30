@@ -427,6 +427,8 @@ dialog.modal[open] { animation: dialogIn 0.35s var(--ease); }
   position: relative;
   max-height: min(86vh, 900px);
   overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
   border-radius: 24px;
   background: #ffffff;
   border: 1px solid rgba(15, 23, 42, 0.08);
@@ -532,7 +534,15 @@ dialog.modal[open] { animation: dialogIn 0.35s var(--ease); }
   .sort-control select { flex: 1; }
   .filter-bar { position: static; display: flex; flex-wrap: wrap; gap: 10px; }
   .filter-search { flex-basis: 100%; }
-  .sector-chips { width: 100%; overflow-x: auto; flex-wrap: nowrap; padding-bottom: 4px; scrollbar-width: none; }
+  .sector-chips {
+    width: 100%;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+  }
   .sector-chips::-webkit-scrollbar { display: none; }
   .filter-select { flex: 1; min-width: 0; }
   .job-card { padding: 20px; }
